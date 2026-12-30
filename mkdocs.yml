@@ -1,6 +1,6 @@
 site_name: CLW Group Special Vehicle Engineering Reference
 site_description: Public engineering and procurement reference for CLW special vehicles.
-site_url: https://clwgroup.readthedocs.io/
+site_url: https://clw-group-special-vehicle-engineering-reference.readthedocs.io/en/latest/
 docs_dir: docs
 theme:
   name: readthedocs
