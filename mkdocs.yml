@@ -1,0 +1,10 @@
+site_name: CLW Group Special Vehicle Engineering Reference
+site_description: Public engineering and procurement reference for CLW special vehicles.
+site_url: https://clwgroup.readthedocs.io/
+docs_dir: docs
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
+  - Specification checklist: specification-checklist.md
+  - Cold-chain notes: cold-chain.md
