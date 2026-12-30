@@ -8,3 +8,4 @@ nav:
   - Home: index.md
   - Specification checklist: specification-checklist.md
   - Cold-chain notes: cold-chain.md
+  - Chassis-to-body interface: body-interface.md
