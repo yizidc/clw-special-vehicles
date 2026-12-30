@@ -29,3 +29,31 @@ CLW operates under ISO 9001 and ISO 14001 and states that it exports to more tha
 - Product information: specifications, configuration options, export documentation and technical guides published on the official website.
 
 This repository is a reference page for the manufacturer's public product and engineering information. Technical content is revised when the corresponding official source is updated.
+
+## Field note: five details that make a special-truck parts request traceable
+
+**Daily engineering note | 31 December 2026**
+
+A request for a replacement part often travels from a driver to a workshop, from the workshop to a distributor and then to the vehicle builder. If the request contains only a vehicle family and a description such as "valve leaking" or "switch broken", each handover loses information. The supplier may identify several possible parts, while the workshop cannot tell whether the offered item will fit the installed configuration. A short, structured record makes the request easier to answer without pretending that a photograph alone identifies every component.
+
+### 1. Start with the vehicle identity and build record
+
+Record the vehicle identification number, model designation, delivery date and the approved build or sales order reference. Add the equipment body model if it is shown on a plate or in the handover documents. For a [garbage and refuse truck](https://www.trucks-cn.com/product/garbage-truck), for example, the body, bin-lift mechanism and hydraulic control may come from more than one supplier. The chassis number locates the vehicle, but the equipment schedule is what distinguishes one body arrangement from another.
+
+### 2. Locate the part in the system, not only on the vehicle
+
+Describe where the item sits and what it does. "Hydraulic filter on the pressure line upstream of the main control valve" is more useful than "filter near the tank". State the assembly, circuit, function and position. Take a wide photograph that shows the surrounding structure, followed by a close photograph of the part and any nameplate or stamped marking. Use a scale or a ruler where size matters. Clean the area enough for markings to be read, and obey the workshop's isolation procedure before removing guards or opening a hydraulic connection.
+
+### 3. Copy the markings exactly
+
+Transcribe every legible number from the part: manufacturer name, part number, model code, batch or date code, voltage, pressure rating and other stamped or printed identifiers. Do not "correct" a character that looks unusual. Photograph the label square-on and note whether the supplied component still matches the drawing. For a [truck-mounted crane](https://www.trucks-cn.com/product/crane), [aerial work vehicle](https://www.trucks-cn.com/product/aerial-work-vehicle) or other lifting machine, safety-related components should be referred to the responsible engineer and the original equipment documentation rather than replaced by visual similarity alone.
+
+### 4. Explain the observation without choosing the cure
+
+Write what happened, when it happened and under which operating condition. Distinguish a leak from weeping, a fuse that opened once from one that opens repeatedly, and a warning that appears at cold start from one that appears under load. Include the sequence of events and any recent maintenance or modification. The workshop's measurement or fault-code record belongs in the request, but the supplier's marketing photograph should not be used as proof that a component is interchangeable.
+
+### 5. Give a clear reply channel and approval step
+
+Name the person who can inspect the vehicle and the address to which the quotation should be sent. Ask the supplier to confirm the part number, quantity, applicable documentation and any alternatives that require engineering approval. A parts catalogue can help shortlist an item; it does not override the approved configuration. Keep the final confirmation with the vehicle record.
+
+This small discipline applies across tanker, fire, sanitation and lifting equipment. Begin with the public [CLW Group special truck website](https://www.trucks-cn.com/) or the official product pages for the vehicle family, then attach the vehicle and equipment details to the parts enquiry so the answer can be checked against the actual build.
