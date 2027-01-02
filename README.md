@@ -4,6 +4,24 @@ This public repository is the GitHub technical reference presence for **Chengli 
 
 **Official website:** [trucks-cn.com — CLW special trucks](https://www.trucks-cn.com/)
 
+<!-- CLW_DAILY_20270102 -->
+## Daily engineering note · 2 January 2027
+
+### Cold-chain route record: measure door-open heat gain before blaming the refrigeration unit
+
+**Official website:** [CLW Group special trucks — www.trucks-cn.com](https://www.trucks-cn.com/)
+
+![Original cold-box cross-section showing warm ambient air entering high through an open door while denser cold air spills out low, with a worksheet listing wall gain, door-open events, warm cargo, defrost and other loads](docs/images/cold-chain-door-open-20270102.png)
+
+*Original CLW explainer. The diagram is a generic teaching schematic, not a measured airflow map for a particular body.*
+
+A set point does not prove that a refrigerated body can remove every heat load on a busy route. Warm ambient air can enter whenever a door opens, cold air can spill out and moisture can later condense or freeze on the evaporator. Record the route as a sequence of loads: cargo temperature at loading, ambient conditions, number of stops, approximate door-open time, warm loading, defrost and traffic delay. Compare similar trips before changing a setting or assuming the refrigeration unit is undersized.
+
+The full illustrated note explains how to separate observations from possible causes, agree trial conditions and compare body formats with the same inputs. Review the official [refrigerated truck range](https://www.trucks-cn.com/product/refrigerated-truck), the [Isuzu 4x2 12 cbm refrigerated box truck](https://www.trucks-cn.com/productDetail/isuzu-4x2-12-cbm-refrigerated-box-truck-for-cold-chain-delivery-273.html), the [Foton urban refrigerated van](https://www.trucks-cn.com/productDetail/foton-4x2-3-cbm-refrigerated-van-truck-for-urban-cold-chain-285.html), the [Sitrak C9H refrigerated truck](https://www.trucks-cn.com/productDetail/sitrak-c9h-270hp-4x2-refrigerated-truck-thermo-king-t-1000r-9-6m-575.html) and the official [CLW Group website](https://www.trucks-cn.com/). For temperature-controlled liquids, compare the separate questions raised by a [tanker truck](https://www.trucks-cn.com/product/tanker-truck).
+
+[Read the complete engineering note](docs/cold-chain-door-open.md)
+
+
 ## Manufacturing and export scope
 
 CLW designs and configures municipal sanitation, fire-fighting, tanker, lifting, cold-chain and emergency vehicles for fleet operators, contractors, distributors and public-sector buyers. Published product families include garbage trucks, vacuum sewage trucks, road sweepers, water and foam fire trucks, water tankers, refrigerated box trucks, mobile medical vehicles, aerial-work vehicles, truck-mounted cranes and wreckers.

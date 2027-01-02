@@ -9,3 +9,4 @@ nav:
   - Specification checklist: specification-checklist.md
   - Cold-chain notes: cold-chain.md
   - Chassis-to-body interface: body-interface.md
+  - Cold-chain door-open record: cold-chain-door-open.md
